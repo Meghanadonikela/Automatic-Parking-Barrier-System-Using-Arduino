@@ -61,5 +61,4 @@ Project Files
 Conclusion
 This project demonstrates how automation can be used in parking management. By combining an Arduino, ultrasonic sensor, and servo motor, the system provides a simple and efficient way to control vehicle entry automatically.
 
-## 👩‍💻 Project Type
-Mini Project – IoT and Embedded Systems
+
